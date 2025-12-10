@@ -1,0 +1,25 @@
+{
+  "targets": [
+    {
+      "name": "chrome-work",
+      "browser": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+      "args": "--profile-directory=\"Profile 2\""
+    },
+    {
+      "name": "chrome-personal",
+      "browser": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+      "args": "--profile-directory=\"Profile 1\""
+    },
+    {
+      "name": "firefox-work",
+      "browser": "C:/Program Files/Mozilla Firefox/firefox.exe",
+      "args": "-p regionskane"
+    }
+  ],
+  "rules": [
+    { "pattern": "^https?://(www\\.)?work\\.example\\.com", "target": "chrome-work" },
+    { "pattern": "personal\\.example\\.com|/personal", "target": "chrome-personal" },
+    { "pattern": "mail|gmail\\.com", "target": "firefox-work" },
+    { "pattern": "dev\\.azure\\.com/regionskane-utv/", "target": "firefox-work" }
+  ]
+}
