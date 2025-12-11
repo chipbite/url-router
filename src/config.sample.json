@@ -12,7 +12,7 @@
     },
     {
       "name": "firefox-work",
-      "browser": "C:/Program Files/Mozilla Firefox/firefox.exe",
+      "browser": "C:/Program Files/WindowsApps/Mozilla.Firefox_145.0.2.0_x64__n80bbvh6b1yt2/VFS/ProgramFiles/Firefox Package Root/firefox.exe",
       "args": "-p regionskane"
     }
   ],
